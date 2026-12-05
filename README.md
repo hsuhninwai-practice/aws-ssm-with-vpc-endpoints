@@ -1,0 +1,1 @@
+# aws-ssm-with-vpc-endpoints
